@@ -2,7 +2,7 @@
   "schema": 1,
   "tier": "metadata",
   "snapshot": "2026-12",
-  "generated_at": "2026-12-17T00:16:58Z",
+  "generated_at": "2026-12-17T00:22:18Z",
   "source": {
     "plugins": "https://api.wordpress.org/plugins/info/1.2/?action=query_plugins",
     "closures": "https://api.wordpress.org/plugins/info/1.2/?action=plugin_information",
@@ -23,36 +23,36 @@
     "reported_by_api": 83330,
     "pages": 334,
     "order": "updated",
-    "duplicates_dropped": 5,
+    "duplicates_dropped": 9,
     "added_by_reread": 0,
     "recovered_by_lookup": 0,
-    "plugins_in_snapshot": 83325
+    "plugins_in_snapshot": 83321
   },
   "headline": {
-    "plugins": 83325,
-    "active_installs": 318636340,
+    "plugins": 83321,
+    "active_installs": 317630190,
     "updated_within_1y": {
       "share_plugins": 0.5093,
-      "share_installs": 0.9501
+      "share_installs": 0.95
     },
     "not_updated_2y": {
       "plugins": 35405,
       "share_plugins": 0.4249,
-      "share_installs": 0.0245
+      "share_installs": 0.0246
     },
     "tested_current_major": {
       "share_plugins": 0.1272,
-      "share_installs": 0.6144
+      "share_installs": 0.6132
     },
     "tested_3plus_behind": {
       "share_plugins": 0.5413,
-      "share_installs": 0.0846
+      "share_installs": 0.0848
     },
     "fewer_than_10_installs": {
-      "plugins": 33812,
+      "plugins": 33813,
       "share_plugins": 0.4058
     },
-    "support_resolution_overall": 0.6079,
+    "support_resolution_overall": 0.6078,
     "closed_since_previous": null
   },
   "changes": null,
@@ -60,7 +60,7 @@
     {
       "key": "lt_10",
       "label": "Fewer than 10",
-      "plugins": 33812,
+      "plugins": 33813,
       "share_plugins": 0.4058,
       "installs": 0,
       "share_installs": 0
@@ -68,9 +68,9 @@
     {
       "key": "10",
       "label": "10 to 99",
-      "plugins": 32864,
+      "plugins": 32863,
       "share_plugins": 0.3944,
-      "installs": 725940,
+      "installs": 725890,
       "share_installs": 0.0023
     },
     {
@@ -78,16 +78,16 @@
       "label": "100 to 999",
       "plugins": 9839,
       "share_plugins": 0.1181,
-      "installs": 2886400,
+      "installs": 2887300,
       "share_installs": 0.0091
     },
     {
       "key": "1k",
       "label": "1,000 to 9,999",
-      "plugins": 4697,
-      "share_plugins": 0.0564,
-      "installs": 13724000,
-      "share_installs": 0.0431
+      "plugins": 4694,
+      "share_plugins": 0.0563,
+      "installs": 13717000,
+      "share_installs": 0.0432
     },
     {
       "key": "10k",
@@ -95,7 +95,7 @@
       "plugins": 1657,
       "share_plugins": 0.0199,
       "installs": 43900000,
-      "share_installs": 0.1378
+      "share_installs": 0.1382
     },
     {
       "key": "100k",
@@ -103,15 +103,15 @@
       "plugins": 390,
       "share_plugins": 0.0047,
       "installs": 96400000,
-      "share_installs": 0.3025
+      "share_installs": 0.3035
     },
     {
       "key": "1m",
       "label": "1 million or more",
-      "plugins": 66,
+      "plugins": 65,
       "share_plugins": 0.0008,
-      "installs": 161000000,
-      "share_installs": 0.5053
+      "installs": 160000000,
+      "share_installs": 0.5037
     }
   ],
   "last_updated": {
@@ -125,26 +125,26 @@
       {
         "key": "lt_3m",
         "label": "Under 3 months",
-        "plugins": 28114,
+        "plugins": 28112,
         "share_plugins": 0.3374,
-        "installs": 271134600,
-        "share_installs": 0.8509
+        "installs": 270130520,
+        "share_installs": 0.8505
       },
       {
         "key": "3m_1y",
         "label": "3 to 12 months",
         "plugins": 14327,
         "share_plugins": 0.1719,
-        "installs": 31602890,
-        "share_installs": 0.0992
+        "installs": 31600920,
+        "share_installs": 0.0995
       },
       {
         "key": "1y_2y",
         "label": "1 to 2 years",
-        "plugins": 5479,
-        "share_plugins": 0.0658,
-        "installs": 8085650,
-        "share_installs": 0.0254
+        "plugins": 5477,
+        "share_plugins": 0.0657,
+        "installs": 8085550,
+        "share_installs": 0.0255
       },
       {
         "key": "gt_2y",
@@ -152,7 +152,7 @@
         "plugins": 35405,
         "share_plugins": 0.4249,
         "installs": 7813200,
-        "share_installs": 0.0245
+        "share_installs": 0.0246
       }
     ]
   },
@@ -162,10 +162,10 @@
       {
         "key": "0",
         "label": "Current major or newer",
-        "plugins": 10601,
+        "plugins": 10599,
         "share_plugins": 0.1272,
-        "installs": 195780430,
-        "share_installs": 0.6144
+        "installs": 194776350,
+        "share_installs": 0.6132
       },
       {
         "key": "1",
@@ -173,7 +173,7 @@
         "plugins": 19121,
         "share_plugins": 0.2295,
         "installs": 74665600,
-        "share_installs": 0.2343
+        "share_installs": 0.2351
       },
       {
         "key": "2",
@@ -181,15 +181,15 @@
         "plugins": 7247,
         "share_plugins": 0.087,
         "installs": 20808740,
-        "share_installs": 0.0653
+        "share_installs": 0.0655
       },
       {
         "key": "3_5",
         "label": "3 to 5 majors behind",
-        "plugins": 10760,
+        "plugins": 10758,
         "share_plugins": 0.1291,
-        "installs": 18609140,
-        "share_installs": 0.0584
+        "installs": 18607070,
+        "share_installs": 0.0586
       },
       {
         "key": "6_10",
@@ -223,9 +223,9 @@
         "key": "none",
         "label": "Not set",
         "plugins": 30476,
-        "share_plugins": 0.3657,
-        "installs": 34860200,
-        "share_installs": 0.1094
+        "share_plugins": 0.3658,
+        "installs": 34858320,
+        "share_installs": 0.1097
       },
       {
         "key": "lt_7",
@@ -233,30 +233,30 @@
         "plugins": 7664,
         "share_plugins": 0.092,
         "installs": 51048860,
-        "share_installs": 0.1602
+        "share_installs": 0.1607
       },
       {
         "key": "7_0_7_3",
         "label": "7.0 to 7.3",
-        "plugins": 9391,
+        "plugins": 9390,
         "share_plugins": 0.1127,
-        "installs": 52698970,
-        "share_installs": 0.1654
+        "installs": 52698920,
+        "share_installs": 0.1659
       },
       {
         "key": "7_4",
         "label": "7.4",
-        "plugins": 27731,
+        "plugins": 27728,
         "share_plugins": 0.3328,
-        "installs": 154874950,
-        "share_installs": 0.4861
+        "installs": 153870720,
+        "share_installs": 0.4844
       },
       {
         "key": "8_0",
         "label": "8.0",
         "plugins": 3687,
-        "share_plugins": 0.0442,
-        "installs": 4269740,
+        "share_plugins": 0.0443,
+        "installs": 4269750,
         "share_installs": 0.0134
       },
       {
@@ -265,7 +265,7 @@
         "plugins": 2679,
         "share_plugins": 0.0322,
         "installs": 6668870,
-        "share_installs": 0.0209
+        "share_installs": 0.021
       },
       {
         "key": "8_2",
@@ -281,7 +281,7 @@
         "plugins": 476,
         "share_plugins": 0.0057,
         "installs": 11758370,
-        "share_installs": 0.0369
+        "share_installs": 0.037
       }
     ],
     "versions": {
@@ -319,9 +319,9 @@
       "6.9": 1,
       "7.0": 4757,
       "7.1": 574,
-      "7.2": 3582,
+      "7.2": 3581,
       "7.3": 478,
-      "7.4": 27731,
+      "7.4": 27728,
       "7.5": 7,
       "7.6": 3,
       "7.8": 2,
@@ -349,32 +349,32 @@
         "label": "Older than 5.0",
         "plugins": 34693,
         "share_plugins": 0.4164,
-        "installs": 88474820,
-        "share_installs": 0.2777
+        "installs": 88474920,
+        "share_installs": 0.2785
       },
       {
         "key": "5",
         "label": "5.x",
-        "plugins": 20123,
+        "plugins": 20121,
         "share_plugins": 0.2415,
-        "installs": 92934550,
-        "share_installs": 0.2917
+        "installs": 91932420,
+        "share_installs": 0.2894
       },
       {
         "key": "6_0_6_4",
         "label": "6.0 to 6.4",
         "plugins": 17737,
         "share_plugins": 0.2129,
-        "installs": 42746350,
-        "share_installs": 0.1342
+        "installs": 42746330,
+        "share_installs": 0.1346
       },
       {
         "key": "6_5_6_9",
         "label": "6.5 to 6.9",
-        "plugins": 7505,
-        "share_plugins": 0.0901,
-        "installs": 53000020,
-        "share_installs": 0.1663
+        "plugins": 7503,
+        "share_plugins": 0.09,
+        "installs": 52995920,
+        "share_installs": 0.1668
       },
       {
         "key": "ge_7",
@@ -382,7 +382,7 @@
         "plugins": 902,
         "share_plugins": 0.0108,
         "installs": 40802070,
-        "share_installs": 0.1281
+        "share_installs": 0.1285
       }
     ],
     "versions": {
@@ -436,24 +436,24 @@
       "4.9": 1318,
       "4.25": 1,
       "4.83": 2,
-      "5.0": 7146,
+      "5.0": 7147,
       "5.1": 419,
-      "5.2": 1462,
+      "5.2": 1461,
       "5.3": 1029,
       "5.4": 591,
       "5.5": 1077,
-      "5.6": 1757,
+      "5.6": 1756,
       "5.7": 540,
-      "5.8": 4885,
+      "5.8": 4884,
       "5.9": 1217,
-      "6.0": 8953,
+      "6.0": 8954,
       "6.1": 593,
       "6.2": 3926,
       "6.3": 1769,
-      "6.4": 2496,
-      "6.5": 3635,
+      "6.4": 2495,
+      "6.5": 3634,
       "6.6": 1348,
-      "6.7": 871,
+      "6.7": 870,
       "6.8": 794,
       "6.9": 857,
       "7.0": 730,
@@ -468,8 +468,8 @@
     "note": "support_threads counts threads opened in the last two months on the plugin forum, as wp.org reports it.",
     "min_threads": 5,
     "plugins_with_min_threads": 288,
-    "threads_total": 10270,
-    "resolved_total": 6243,
+    "threads_total": 10269,
+    "resolved_total": 6241,
     "median_resolution": 0.8017,
     "buckets": [
       {
@@ -511,15 +511,15 @@
     ]
   },
   "ratings": {
-    "rated_plugins": 31627,
+    "rated_plugins": 31624,
     "buckets": [
       {
         "key": "none",
         "label": "No ratings",
-        "plugins": 51698,
-        "share_plugins": 0.6204,
-        "installs": 2308570,
-        "share_installs": 0.0072
+        "plugins": 51697,
+        "share_plugins": 0.6205,
+        "installs": 2308550,
+        "share_installs": 0.0073
       },
       {
         "key": "lt_2",
@@ -527,7 +527,7 @@
         "plugins": 992,
         "share_plugins": 0.0119,
         "installs": 2845390,
-        "share_installs": 0.0089
+        "share_installs": 0.009
       },
       {
         "key": "2_3",
@@ -535,31 +535,31 @@
         "plugins": 849,
         "share_plugins": 0.0102,
         "installs": 6663490,
-        "share_installs": 0.0209
+        "share_installs": 0.021
       },
       {
         "key": "3_4",
         "label": "3 to 3.9",
-        "plugins": 3300,
+        "plugins": 3299,
         "share_plugins": 0.0396,
-        "installs": 21344510,
-        "share_installs": 0.067
+        "installs": 21340510,
+        "share_installs": 0.0672
       },
       {
         "key": "4_45",
         "label": "4 to 4.4",
-        "plugins": 3570,
+        "plugins": 3569,
         "share_plugins": 0.0428,
-        "installs": 54112700,
-        "share_installs": 0.1698
+        "installs": 54112750,
+        "share_installs": 0.1704
       },
       {
         "key": "45_5",
         "label": "4.5 to 5",
-        "plugins": 22916,
+        "plugins": 22915,
         "share_plugins": 0.275,
-        "installs": 231361680,
-        "share_installs": 0.7261
+        "installs": 230359500,
+        "share_installs": 0.7252
       }
     ]
   },
@@ -574,19 +574,19 @@
     "2011": 2369,
     "2012": 2886,
     "2013": 3128,
-    "2014": 3699,
+    "2014": 3698,
     "2015": 4202,
     "2016": 4159,
     "2017": 3808,
     "2018": 3631,
     "2019": 3703,
-    "2020": 4056,
-    "2021": 3394,
-    "2022": 3158,
+    "2020": 4055,
+    "2021": 3393,
+    "2022": 3157,
     "2023": 1822,
-    "2024": 3286,
+    "2024": 3285,
     "2025": 5968,
-    "2026": 25421
+    "2026": 25422
   },
   "closures": {
     "available": false,
