@@ -1,0 +1,86 @@
+name: Snapshot
+
+on:
+  schedule:
+    # 04:23 UTC on the 1st of every month.
+    - cron: '23 4 1 * *'
+  workflow_dispatch:
+    inputs:
+      snapshot:
+        description: Take a new snapshot (off = only run tests and rebuild Pages)
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: snapshot-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm test
+
+  snapshot:
+    needs: test
+    if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.snapshot)
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Crawl wp.org and aggregate
+        run: node bin/snapshot.js
+      - name: Commit the snapshot
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data
+          if git diff --cached --quiet; then
+            echo 'No changes.'
+            exit 0
+          fi
+          git commit -m "data: snapshot $(date -u +%Y-%m)"
+          git push
+
+  pages:
+    needs: [test, snapshot]
+    if: >-
+      always() && needs.test.result == 'success' &&
+      (needs.snapshot.result == 'success' || needs.snapshot.result == 'skipped') &&
+      github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node bin/build-pages.js
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4

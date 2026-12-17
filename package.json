@@ -1,0 +1,16 @@
+{
+  "name": "wp-plugin-hygiene",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Monthly health data for the WordPress.org plugin directory, built from the public wp.org API.",
+  "license": "GPL-2.0-or-later",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "snapshot": "node bin/snapshot.js",
+    "pages": "node bin/build-pages.js"
+  }
+}
